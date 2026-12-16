@@ -1,9 +1,7 @@
 > [!IMPORTANT]
->Work in progress!
+>No longer using
 
-Currently I am: 
-- Customizing for personal use
-- Writing posts
+There were a lot of things I don't understand yet, so I'm just keeping it to learn from.
 
 Below is the README from the original repo.
 
